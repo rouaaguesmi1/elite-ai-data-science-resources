@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="70" viewBox="0 0 220 70" role="img" aria-label="18.06 Linear Algebra">
+<defs><clipPath id="c"><rect width="220" height="70" rx="6"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="220" height="70" fill="#efebfc"/><rect width="6" height="70" fill="#6a4ce2"/></g>
+<rect x="0.5" y="0.5" width="219" height="69" rx="6" fill="none" stroke="#d6d6d6"/>
+<g transform="translate(16 19)" fill="none" stroke="#4f35b8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 H4 V28 H8 M24 4 H28 V28 H24"/><circle cx="11" cy="10" r="1.6"/><circle cx="16" cy="10" r="1.6"/><circle cx="21" cy="10" r="1.6"/><circle cx="11" cy="16" r="1.6"/><circle cx="16" cy="16" r="1.6"/><circle cx="21" cy="16" r="1.6"/><circle cx="11" cy="22" r="1.6"/><circle cx="16" cy="22" r="1.6"/><circle cx="21" cy="22" r="1.6"/></g>
+<text x="60" y="30" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#191919"><tspan x="60" dy="0">18.06 Linear Algebra</tspan></text>
+<text x="60" y="45.0" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="9" fill="#555555">MIT OpenCourseWare</text>
+</svg>

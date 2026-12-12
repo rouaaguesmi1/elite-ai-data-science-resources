@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="170" viewBox="0 0 120 170" role="img" aria-label="Reinforcement Learning from Human Feedback">
+<defs><clipPath id="c"><rect width="120" height="170" rx="6"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="120" height="170" fill="#fcedf3"/><rect width="9" height="170" fill="#ee7fac"/></g>
+<rect x="0.5" y="0.5" width="119" height="169" rx="6" fill="none" stroke="#d6d6d6"/>
+<g transform="translate(19 12) scale(0.8)" fill="none" stroke="#a8335f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7 H28 M4 13 H24 M4 19 H28 M4 25 H18"/></g>
+<text x="19" y="56" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#191919"><tspan x="19" dy="0">Reinforcement</tspan><tspan x="19" dy="13.5">Learning from</tspan><tspan x="19" dy="13.5">Human</tspan><tspan x="19" dy="13.5">Feedback</tspan></text>
+<text x="19" y="158" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="8.5" fill="#555555"><tspan x="19" dy="0">Nathan Lambert</tspan></text>
+</svg>

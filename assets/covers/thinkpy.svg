@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="170" viewBox="0 0 120 170" role="img" aria-label="Think Python and Think Stats">
+<defs><clipPath id="c"><rect width="120" height="170" rx="6"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="120" height="170" fill="#eaf2fc"/><rect width="9" height="170" fill="#257de0"/></g>
+<rect x="0.5" y="0.5" width="119" height="169" rx="6" fill="none" stroke="#d6d6d6"/>
+<g transform="translate(19 12) scale(0.8)" fill="none" stroke="#1757ac" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 8 L3 16 L11 24 M21 8 L29 16 L21 24 M18 6 L14 26"/></g>
+<text x="19" y="56" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#191919"><tspan x="19" dy="0">Think Python</tspan><tspan x="19" dy="13.5">and Think Stats</tspan></text>
+<text x="19" y="158" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="8.5" fill="#555555"><tspan x="19" dy="0">Allen Downey</tspan></text>
+</svg>

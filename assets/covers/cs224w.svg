@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="70" viewBox="0 0 220 70" role="img" aria-label="CS224W: Machine Learning with Graphs">
+<defs><clipPath id="c"><rect width="220" height="70" rx="6"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="220" height="70" fill="#fdf4de"/><rect width="6" height="70" fill="#f2a600"/></g>
+<rect x="0.5" y="0.5" width="219" height="69" rx="6" fill="none" stroke="#d6d6d6"/>
+<g transform="translate(16 19)" fill="none" stroke="#8f6000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="8" r="3"/><circle cx="25" cy="6" r="3"/><circle cx="16" cy="17" r="3"/><circle cx="6" cy="26" r="3"/><circle cx="27" cy="25" r="3"/><path d="M8.5 10 L13.5 15 M22.5 7.5 L18.3 15 M8.5 24 L13.5 19 M18.8 18.5 L24.5 23.5 M9 8 L22 6.3"/></g>
+<text x="60" y="24" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#191919"><tspan x="60" dy="0">CS224W: Machine</tspan><tspan x="60" dy="13.5">Learning with Graphs</tspan></text>
+<text x="60" y="52.5" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="9" fill="#555555">Stanford</text>
+</svg>

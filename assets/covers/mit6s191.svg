@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="70" viewBox="0 0 220 70" role="img" aria-label="6.S191: Introduction to Deep Learning">
+<defs><clipPath id="c"><rect width="220" height="70" rx="6"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="220" height="70" fill="#eaf2fc"/><rect width="6" height="70" fill="#257de0"/></g>
+<rect x="0.5" y="0.5" width="219" height="69" rx="6" fill="none" stroke="#d6d6d6"/>
+<g transform="translate(16 19)" fill="none" stroke="#1757ac" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="8" r="2.5"/><circle cx="5" cy="24" r="2.5"/><circle cx="16" cy="5" r="2.5"/><circle cx="16" cy="16" r="2.5"/><circle cx="16" cy="27" r="2.5"/><circle cx="27" cy="16" r="2.5"/><path d="M7 9 L14 6 M7 9 L14 15 M7 9 L14 26 M7 23 L14 6 M7 23 L14 17 M7 23 L14 26 M18 6 L25 15 M18 16 L24.5 16 M18 26 L25 17"/></g>
+<text x="60" y="24" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#191919"><tspan x="60" dy="0">6.S191: Introduction</tspan><tspan x="60" dy="13.5">to Deep Learning</tspan></text>
+<text x="60" y="52.5" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="9" fill="#555555">MIT</text>
+</svg>

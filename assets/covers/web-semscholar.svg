@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="70" viewBox="0 0 220 70" role="img" aria-label="Semantic Scholar">
+<defs><clipPath id="c"><rect width="220" height="70" rx="6"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="220" height="70" fill="#eaf2fc"/><rect width="6" height="70" fill="#257de0"/></g>
+<rect x="0.5" y="0.5" width="219" height="69" rx="6" fill="none" stroke="#d6d6d6"/>
+<g transform="translate(16 19)" fill="none" stroke="#1757ac" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="13"/><path d="M3 16 H29 M16 3 C9 9 9 23 16 29 M16 3 C23 9 23 23 16 29"/></g>
+<text x="60" y="30" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#191919"><tspan x="60" dy="0">Semantic Scholar</tspan></text>
+<text x="60" y="45.0" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="9" fill="#555555">semanticscholar.org</text>
+</svg>

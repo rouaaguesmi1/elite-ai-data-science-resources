@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="70" viewBox="0 0 220 70" role="img" aria-label="Welch Labs">
+<defs><clipPath id="c"><rect width="220" height="70" rx="6"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="220" height="70" fill="#fde9e9"/><rect width="6" height="70" fill="#ec4647"/></g>
+<rect x="0.5" y="0.5" width="219" height="69" rx="6" fill="none" stroke="#d6d6d6"/>
+<g transform="translate(16 19)" fill="none" stroke="#b52a2b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="28" height="20" rx="5"/><path d="M13 11 L21 16 L13 21 Z"/></g>
+<text x="60" y="30" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#191919"><tspan x="60" dy="0">Welch Labs</tspan></text>
+<text x="60" y="45.0" font-family="Helvetica, Arial, 'Segoe UI', sans-serif" font-size="9" fill="#555555">@WelchLabsVideo</text>
+</svg>
